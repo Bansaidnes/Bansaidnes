@@ -38,7 +38,3 @@ One-line install, works on any x86_64 distro. → [bansaidn.es/ghelper-linux](ht
 **Learning:** Rust
 
 **Tools:** VS Code, IntelliJ, Git, Docker, Blender, Godot, Unity, Claude Code, OpenCode
-
----
-
-<p align="center"><i>Always tinkering with something. Feel free to open an issue or say hi.</i></p>
