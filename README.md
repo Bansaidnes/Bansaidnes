@@ -2,7 +2,7 @@
 
 <p align="center">
   CS student at <b>Iowa State University</b>, with a minor in AI. I like building tools I actually use,<br>
-  from Windows utilities to Linux desktop apps to my own [video sharing service](https://bansaidn.es/clips).
+  from Windows utilities to Linux desktop apps to my own <a href="https://bansaidn.es/clips">video sharing service</a>.
 </p>
 
 <p align="center">
