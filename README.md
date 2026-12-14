@@ -16,7 +16,7 @@
 
 **[G-Helper Linux](https://github.com/Bansaidnes/GHelper-Linux)**: a Linux port of [G-Helper](https://github.com/seerge/g-helper), the lightweight Armoury Crate alternative for ASUS laptops.
 Same windows and layout as on Windows: performance modes, fan curves, power limits, GPU modes, Slash and AniMe lighting, battery limit and more.
-One-line install, works on any x86_64 distro. → [bansaidn.es/ghelper-linux](https://bansaidn.es/ghelper-linux/)
+One-line install, works on any x86_64 distro.
 
 <a href="https://github.com/Bansaidnes/GHelper-Linux">
   <img src="https://raw.githubusercontent.com/Bansaidnes/GHelper-Linux/main/docs/images/hero.jpg" alt="G-Helper Linux" width="640">
